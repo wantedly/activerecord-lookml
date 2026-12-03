@@ -39,9 +39,9 @@ jobs:
       RUBYOPT: -W:deprecated
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@v2.8.0
     - name: Set up Ruby
-      uses: ruby/setup-ruby@v1
+      uses: ruby/setup-ruby@v1.346.0
       with:
         ruby-version: ${{ matrix.ruby-version }}
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
